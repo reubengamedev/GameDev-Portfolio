@@ -1,0 +1,122 @@
+<!DOCTYPE HTML>
+<!--
+	Verti by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Crash Course</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="is-preload right-sidebar">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+			<div id="header-wrapper">
+				<header id="header" class="container">
+			</div>
+
+			<!-- Main -->
+			<div id="main-wrapper">
+				<div class="container">
+					<div class="row gtr-200">
+						<div class="col-8 col-12-medium">
+							<div id="content">
+
+								<!-- Content -->
+								<article>
+
+									<h2>Crash Course</h2>
+
+									<p>This game was developed over 15 weeks as a part of a university group project assignment in collaboration with 4 other students, made in Unity using C#. The game was made as a 'sit-and-survive' system management type game, semi-inspired by the early 'Five Nights at Freddy's' games, consisting of looking around the area, keeping the various systems functional and trying to open the door before either the time runs out or the alien(s) get you. My role was the lead programmer, doing most, if not all of the programming work associated with this project.</p>
+
+									<h3>Personal Contributions to the Project: </h3>
+									<p>Camera Movement - The camera is fixed to one of the 4 cardinal directions, with the changing of view direction occuring when the mouse is moved to either side of the screen, which then lerps the current camera direction to the new target direction. This code was partially lifted from a previous project I worked on during high school, but fitted to contain 4 direction targets rather than 2.</p>
+									<p>Sine Wave Alignment - This puzzles consists of 2 sine waves that appear on a monitor that slowly go out of sync with one another by fluctuating their amplitude/frequency over time. When the sine waves are far enough apart on amp/freq, all other puzzles become uninteractable until they are realigned using the two sliding controls beneath the monitor they are shown on. </p>
+									<p>Oxygen Pump - As time goes on, the oxygen in the ship depletes, requiring the player to use the pump object to restabilise the oxygen levels in the ship, otherwise, a blur effect is applied to the screen making it harder for the player to interact with the rest of the game. Next to the pump is a percentage value of the current oxygen level in the ship </p>
+									<p>Light Switches - Occasionally during gameplay, some of the ship's lights will go out, requiring you to find the light breaker, and flip back on all the switches that were turned off. The turned off switches are randomly generated each time, and turn red to help the player see which switches they need to flip. </p>
+									<p>Filling Meter - Similar to the oxygen system, a value slowly depletes over time, but if the value of this meter reaches 0, it is an instant loss for the player. To increase the meter, the player must repeatedly spam the 'E' key on their keyboard. </p>
+									<p>Aliens - There are 3 different things that the alien can do to impede your progress: Stop camera movement for a period of time, speed up the rate of oxygen/life meter depletion + makes the sine waves unsync quicker, and stop the door from being spun. To avoid being stunned, you have to quickly move the camera away from the current direction if the stun alien is visible. To stop the alien that destabilises the ship's systems, you have to click on it, and to stop the door from getting stuck, you either have to spin it very slowly, or deal with the other issues on the ship. </p>
+
+									<h3>Reflection on the Project - </h3>
+									<p>There were various personnell issues on this project, such as what would have been a co-programmer contributing almost nothing to the project, and when they did contribute have their code be broken to the point of me rewriting it on my own. One of our designers also went no-contact in the month before the deadline, leaving more slack to be picked up by the rest of the team.</p>
+
+								</article>
+
+							</div>
+						</div>
+						<div class="col-4 col-12-medium">
+							<div id="sidebar">
+
+								<!-- Sidebar -->
+								<section>
+									<footer>
+										<a href="crashcoursebuild/index.html" class="button icon solid fa-info-circle">Play In Browser</a>
+									</footer>
+								</section>
+
+								<section>
+									<h3>Screenshots</h3>
+									<ul class="style2">
+										<a class="image featured"><img src="images/crashcourse2.png" alt="" /></a>
+										<a class="image featured"><img src="images/crashcourse3.png" alt="" /></a>
+										<a class="image featured"><img src="images/crashcourse4.png" alt="" /></a>
+									</ul>
+								</section>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Footer -->
+			<div id="footer-wrapper">
+				<footer id="footer" class="container">
+					<div class="row">
+						<div class="col-3 col-6-medium col-12-small">
+
+							<!-- Contact -->
+							<section class="widget contact last">
+								<h3>Contact Me</h3>
+								<ul>
+									<li><a href="https://www.linkedin.com/in/reuben-nicholls-449345453/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/reubengamedev" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+									<li><a href="https://x.com/NichollsRe96035" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+								</ul>
+								<p>
+									reubengamedev.gmail.com<br />
+									+61 0431 296 601
+								</p>
+							</section>
+
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-12">
+							<div id="copyright">
+								<ul class="menu">
+									<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</footer>
+			</div>
+
+		</div>
+
+		<!-- Scripts -->
+
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.dropotron.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
